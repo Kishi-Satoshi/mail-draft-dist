@@ -19,7 +19,7 @@ description: Chromeで開いたOutlook on the webに、本人らしい文面の�
 
 ### 1. 確かめる
 - 個人スキル `my-mail-style` があれば読む。なければ一般的な丁寧体で書き、最後に `learn-style` を一言すすめる。
-- `references/framework.md`、`references/rules.md`、`references/recipients.md` を読む。
+- `references/framework.md`、`references/rules.md`、`references/recipients.md`、`references/signature.md` を読む。
 
 ### 2. 元メールを読む（返信のとき）
 - 返信先は、開いているスレッドの最新の1通とする。「◯◯さんの◯月◯日のメールに返信します」と示す。どれか迷うときは聞く。
@@ -58,6 +58,7 @@ description: Chromeで開いたOutlook on the webに、本人らしい文面の�
 
 > **宛先**：返信 / 全員に返信（To・Ccの全員。社外の人と配布グループは明記）
 > **宛先の確認**：足りない人、外したほうがよい人、To・Ccの入れ替え（なければ省く）
+> **署名**：入れる / なし（理由を一言）
 > **件名**：
 > **本文**：（全文）
 > **この方針にした理由**：採用した方針と理由を1〜2文
