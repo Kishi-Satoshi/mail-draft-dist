@@ -7,7 +7,7 @@
       "name": "mail-draft",
       "displayName": "mail-draft",
       "source": "./plugins/mail-draft",
-      "description": "Chromeで開いたOutlookに、本人らしい文面のメール下書きを作ります。送信は必ず本人が行います。（試作版）"
+      "description": "Chromeで開いたOutlookに、本人らしい文面のメール下書きを作ります。送信は必ず本人が行います。"
     }
   ]
 }

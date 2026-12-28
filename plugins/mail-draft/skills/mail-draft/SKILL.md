@@ -18,7 +18,6 @@ description: Chromeで開いたOutlook on the webに、本人らしい文面の�
 ## 手順
 
 ### 1. 確かめる
-- 会社のメールボックスなら、情報システム部門の許可が出ているかを本人に聞く（同じ会話で確認済みなら不要）。許可がなければ止める。
 - 個人スキル `my-mail-style` があれば読む。なければ一般的な丁寧体で書き、最後に `learn-style` を一言すすめる。
 - `references/framework.md`、`references/rules.md`、`references/recipients.md` を読む。
 
