@@ -1,5 +1,5 @@
 ---
-name: draft-mail
+name: mail-draft
 description: Chromeで開いたOutlook on the webに、本人らしい文面のメール下書き（返信・新規）を作る。「返信を書いて」「下書きを作って」「メールの下書き」「このメールに返事」「日程調整のメールを書いて」と言われたときに使う。送信はしない。
 ---
 
