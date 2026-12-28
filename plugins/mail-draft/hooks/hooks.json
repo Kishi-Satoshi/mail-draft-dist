@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*([Cc]hrome|[Bb]rowser).*",
+        "hooks": [
+          { "type": "command", "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/block-send-key.sh\"", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}

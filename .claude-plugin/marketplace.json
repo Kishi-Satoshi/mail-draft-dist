@@ -1,0 +1,13 @@
+{
+  "name": "mail-draft-dist",
+  "owner": { "name": "Kishi-Satoshi" },
+  "description": "Outlook on the webに、本人らしい文面のメール下書きを作るプラグイン",
+  "plugins": [
+    {
+      "name": "mail-draft",
+      "displayName": "mail-draft",
+      "source": "./plugins/mail-draft",
+      "description": "Chromeで開いたOutlookに、本人らしい文面のメール下書きを作ります。送信は必ず本人が行います。（試作版）"
+    }
+  ]
+}
