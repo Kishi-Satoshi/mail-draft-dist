@@ -1,6 +1,6 @@
 {
   "name": "mail-draft",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "description": "Chromeで開いたOutlookに、本人らしい文面のメール下書きを作ります。送信は必ず本人が行います。",
   "author": { "name": "Kishi-Satoshi" }
 }
